@@ -1,7 +1,17 @@
 ---
 title: "website"
- format: html
+author: "Luca Franceschinelli"
+format:
+ html:
   toc: true
+  toc-title: Contents
+  toc-location: left
+  number-sections: true
+  embed-resources: true
+execute:
+  cache: true
+  results: hide
+  echo: false
 ---
 
 this is my website
